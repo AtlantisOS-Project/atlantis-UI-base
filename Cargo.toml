@@ -67,7 +67,7 @@ experimental-api = ["dep:networkmanager", "dep:tokio", "dep:thiserror"]
 gtk4 = { version = "0.11", features = ["v4_20"]}
 # "std": set_boxed_logger; the syslog crate used to switch it on, but it is Unix only
 log = { version = "0.4", features = ["std"] }
-gettext-rs = { version = "0.8", features = ["gettext-system"] }
+gettext-rs = { version = "0.9", features = ["gettext-system"] }
 gio = "0.22"
 adw = { version = "0.9.1", package = "libadwaita", features = ["v1_8"] }
 glib = "0.22"
